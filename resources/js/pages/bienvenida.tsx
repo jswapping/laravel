@@ -18,7 +18,7 @@ export default function Bienvenida({ nombre, color, destacado=false, tamano }: B
                 color === "red" && "text-red-500",
                 color === "blue" && "text-blue-500",
                 color == null && "text-black",
-                destacado && "bg-amber-300 p-2",
+                destacado && "bg-amber-300 p-1 inline-block",
                 tamano == "small" && "text-sm" || tamano == "medium" && "text-xl" || tamano == "large" && "text-3xl"
             )}>Bienvenido, {nombre}.</h1>
         </div>
