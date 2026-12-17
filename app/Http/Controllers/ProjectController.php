@@ -21,7 +21,10 @@ class ProjectController extends Controller
     public function show($id)
     {
         $project = Project::findOrFail($id);
-        return view('projects.project', compact('project'));
+        return Inertia::render('Projects/Show', [
+            'project' => $project
+        ]);
+        //return view('projects.project', compact('project'));
     }
 
 }
