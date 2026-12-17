@@ -2,11 +2,13 @@ import { Head } from '@inertiajs/react';
 import { Badge } from '@/components/ui/badge'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { dashboard } from '@/routes';
+import Bienvenida from './bienvenida';
 
 export default function Dashboard() {
 
     return (
         <>
+            <Bienvenida nombre="Jose" destacado={true} tamano="large"/>
             <Head title="Dashboard" />
             <div className="flex h-full flex-1 flex-col gap-4 overflow-x-auto rounded-xl p-4">
                 {/*Dividimos en 2 si es movil y en 4 si es pc.*/}
