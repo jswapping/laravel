@@ -3,7 +3,6 @@ import { dashboard } from '@/routes';
 import Bienvenida from './bienvenida';
 import MiniTarjeta, { TarjetaTareas } from './tarjeta';
 
-
 export default function Dashboard() {
 
     return (

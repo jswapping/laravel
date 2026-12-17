@@ -29,7 +29,7 @@ export function TarjetaTareas({titulo, tareas}:TarjetaTareasProps){
     return (
         <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-                <CardTitle className="text-sm font-medium">{titulo}</CardTitle>
+                <CardTitle className="text-xl font-medium">{titulo}</CardTitle>
                 <Badge className="bg-green-100 text-green-800">
                     Total: {tareas.length}
                 </Badge>

@@ -1,7 +1,7 @@
 <?php
 
 namespace App\Http\Controllers;
-
+use Inertia\Inertia;
 use App\Models\Project;
 
 class ProjectController extends Controller
@@ -10,7 +10,11 @@ class ProjectController extends Controller
     {
         $projects = Project::all();
 
-        return view('projects.index', compact('projects'));
+        return Inertia::render('Projects/Index', [
+            'projects' => $projects
+        ]);
+
+        // return view('projects.index', compact('projects'));
     }
 
 
