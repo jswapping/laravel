@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 use Inertia\Inertia;
 use App\Models\Project;
+use App\Http\Requests\StoreProjectRequest;
 
 class ProjectController extends Controller
 {
@@ -27,4 +28,16 @@ class ProjectController extends Controller
         //return view('projects.project', compact('project'));
     }
 
+    public function create(){
+        return Inertia::render('Projects/Create');
+    }
+
+    public function store(StoreProjectRequest $request)
+    {
+
+        $data = $request->validated();
+        Project::create($data);
+
+        return redirect('/projects');
+    }
 }

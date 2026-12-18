@@ -20,7 +20,6 @@ function Proyecto({id, name, description}:Project){
                 </CardHeader>
                 <CardContent>{description}</CardContent>
                 <CardContent className='text-sm'>{id}</CardContent>
-                
             </Card>
             <Button className='m-1 p-2' onClick={() => window.open(`/projects/${id}`)}>View more</Button>
         </div>

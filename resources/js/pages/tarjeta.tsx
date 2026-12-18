@@ -33,7 +33,7 @@ export function TarjetaTareas({titulo, tareas}:TarjetaTareasProps){
                 <Badge className="bg-green-100 text-green-800">
                     Total: {tareas.length}
                 </Badge>
-            </CardHeader>
+            </CardHeader>   
             <div className={cn("p-2")}>
                 <Card className="p-4 m-2">{tareas[0]}</Card>
                 <Card className="p-4 m-2">{tareas[1]}</Card>

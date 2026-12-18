@@ -23,7 +23,9 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
 use App\Http\Controllers\ProjectController;
 
-Route::get('/projects', [ProjectController::class, 'index']); // API
+Route::get('/projects', [ProjectController::class, 'index']);
+Route::get('/projects/create', [ProjectController::class, 'create']);
+Route::post('/projects', [ProjectController::class, 'store']);
 Route::get('/projects/{id}', [ProjectController::class, 'show']);
 
 require __DIR__.'/settings.php';
